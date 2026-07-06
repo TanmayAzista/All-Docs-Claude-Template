@@ -36,3 +36,16 @@ The intended split:
 - `Templates/` — the note templates everything above is built from.
 
 Full conventions (frontmatter, linking style, commit format, etc.) are in `CLAUDE.md`. `Home.md` is the in-app entry point once the vault is set up.
+
+## Worth reading before you dive in
+
+Every folder here has an index note at its root, and each one exists for a specific reason rather than just being a container. It's worth actually reading them once — they're short, and each one explains the convention it's demonstrating:
+
+- [`Projects/Projects.md`](Projects/Projects.md) — how projects are grouped and status is tracked, and when a project earns tiered subfolders instead of a single note.
+- [`Ideas/Ideas.md`](Ideas/Ideas.md) — see below, this one's worth reading closely.
+- [`Tracker/Tracker.md`](Tracker/Tracker.md) — why time-based logs (what happened, when) are kept separate from project docs (what a system is).
+- [`Discussions/Open Questions.md`](Discussions/Open Questions.md) — why unresolved TBDs get logged centrally instead of silently resolved one way and forgotten.
+- [`Tasks.md`](Tasks.md) — why every task is mirrored here instead of only living three folders deep inside a project note.
+- `Templates/*.md` — the five templates (Daily, Monthly, Quarterly, Project, Idea) that every note above is instantiated from. Read these once and you've effectively read the shape of everything in the vault.
+
+**Ideas deserve special mention.** Most of what you actually try doesn't start as a project — it starts as "what if I tried X," a scratch spike that might go nowhere. That kind of work doesn't fit neatly into `Projects/` (it's not committed work) but is too easy to lose if it only lives in your head or a throwaway note. `Ideas/` is built specifically for that gap: one file per idea, with a fixed shape (what it is, why it'd probably work, how it's useful, steps, assumptions, what was done, validation), kept **permanently — even if it fails**. That last part matters most: a documented dead end means you don't rediscover the same dead end six months later, and a documented success is a paper trail for why something works the way it does. Since writing one up costs almost nothing and pays off much later, capture the half-formed ones too, not just the ones you're already confident about.
