@@ -1,6 +1,7 @@
 ---
 type: quarterly-summary
 created: {{date}}
+updated: {{date}}
 period: 
 tags: [reports, career]
 ---

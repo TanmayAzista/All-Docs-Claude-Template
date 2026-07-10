@@ -1,6 +1,7 @@
 ---
 type: monthly
 created: {{date}}
+updated: {{date}}
 period: 
 tags: []
 ---
