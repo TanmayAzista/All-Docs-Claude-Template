@@ -1,3 +1,10 @@
+---
+type: index
+tags: [projects]
+created: {{date}}
+updated: {{date}}
+---
+
 # Projects
 
 Index of active and past work, grouped by **project** and by **type** (Work / Personal / Experiment). Status reflects the quarterly reports in [[Tracker/Tracker|Tracker]] where available — treat those as the source of truth over older in-repo docs when they disagree.
@@ -23,12 +30,12 @@ The graph view (`.obsidian/graph.json`) is colour-coded to mirror the grouping a
 
 | Colour family | Type | Projects |
 |---|---|---|
-| Blue (shades) | Work | Project1, Project2 |
+| Distinct hues | Work | Project1 (blue), Project2 (teal) |
 | Orange (shades) | Experiment | Project4 |
 | Green (shades) | Personal | Project3 |
 | Purple | Tracker (logs/monthly rollups/quarterly reports) | everything under `Tracker/` |
 
-Each project is its own query/colour (so individual clusters are still distinguishable), grouped into families by hue so type is readable at a glance. See [[../CLAUDE|CLAUDE.md]] step 6 for how to add a new project's colour group.
+Experiment/Personal/Tracker use one hue per type (shades within the family) so type reads at a glance. Work gives that up once it has more than a couple of projects — same-family shades get too close to tell apart — so each Work project instead gets its own clearly distinct hue, chosen to avoid clashing with the orange/green/purple used elsewhere. See [[../CLAUDE|CLAUDE.md]] step 6 for how to add a new project's colour group.
 
 ## Documentation conventions used here
 
@@ -38,5 +45,5 @@ Each project is its own query/colour (so individual clusters are still distingui
 
 ## Reference
 
-- [[Tracker/Quarterly/2026-Q1|2026-Q1]] — quarterly reports, the most reliable project-status source in this vault.
+- [[2026-Q1]] — quarterly reports, the most reliable project-status source in this vault.
 - [[Discussions/Open Questions|Open Questions]] — contradictions and things flagged to confirm later.

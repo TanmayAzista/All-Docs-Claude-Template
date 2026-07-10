@@ -1,3 +1,10 @@
+---
+type: index
+tags: [tasks]
+created: {{date}}
+updated: {{date}}
+---
+
 # Tasks
 
 Every pending task across every project, in one place — mirrors what's actually checked off inside each project's own notes. The point: a task written only inside a sub-doc three folders deep gets missed; this file exists so nothing does. Same idea as [[Discussions/Open Questions|Open Questions]], but for things to *do* instead of things to *ask*.

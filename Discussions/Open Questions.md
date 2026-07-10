@@ -1,6 +1,7 @@
 ---
 type: discussion-log
 created: {{date}}
+updated: {{date}}
 tags: [memory, follow-up]
 ---
 

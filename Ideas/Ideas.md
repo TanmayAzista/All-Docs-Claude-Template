@@ -1,3 +1,10 @@
+---
+type: index
+tags: [ideas]
+created: {{date}}
+updated: {{date}}
+---
+
 # Ideas
 
 A permanent record of things worth trying — kept even if the idea failed, since knowing what didn't work (and why) is as valuable as knowing what did.
