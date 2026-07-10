@@ -29,11 +29,13 @@ The intended split:
 ## What's in here
 
 - `Projects/` — every project, grouped `Work/`/`Personal/`, tiered subfolders for projects with real sub-problems.
-- `Tracker/` — daily/monthly/quarterly logs (what happened, when).
+- `Tracker/` — daily/monthly/quarterly/yearly logs (what happened, when), nested `<year>/<quarter>/<month>/<date>.md`.
 - `Ideas/` — a permanent record of things worth trying, kept even if they failed.
 - `Discussions/Open Questions.md` — contradictions and unresolved TBDs to confirm later.
 - `Tasks.md` — every pending task, mirrored from each project note.
 - `Templates/` — the note templates everything above is built from.
+- `Inbox/` — a mail-model inbox for doc-sync notifications from external Claude Code project sessions, if you wire up the optional MCP servers (see `Inbox/Inbox.md`).
+- `Conversations/` — created only when it's first needed: one file per significant vault-meta discussion (decisions about the vault's own structure/tooling), not every exchange.
 
 Full conventions (frontmatter, linking style, commit format, etc.) are in `CLAUDE.md`. `Home.md` is the in-app entry point once the vault is set up.
 
@@ -46,6 +48,7 @@ Every folder here has an index note at its root, and each one exists for a speci
 - [`Tracker/Tracker.md`](Tracker/Tracker.md) — why time-based logs (what happened, when) are kept separate from project docs (what a system is).
 - [`Discussions/Open Questions.md`](Discussions/Open Questions.md) — why unresolved TBDs get logged centrally instead of silently resolved one way and forgotten.
 - [`Tasks.md`](Tasks.md) — why every task is mirrored here instead of only living three folders deep inside a project note.
+- [`Inbox/Inbox.md`](Inbox/Inbox.md) — the mail-model convention for cross-project doc-sync notifications, and how to process them.
 - `Templates/*.md` — the five templates (Daily, Monthly, Quarterly, Project, Idea) that every note above is instantiated from. Read these once and you've effectively read the shape of everything in the vault.
 
 **Ideas deserve special mention.** Most of what you actually try doesn't start as a project — it starts as "what if I tried X," a scratch spike that might go nowhere. That kind of work doesn't fit neatly into `Projects/` (it's not committed work) but is too easy to lose if it only lives in your head or a throwaway note. `Ideas/` is built specifically for that gap: one file per idea, with a fixed shape (what it is, why it'd probably work, how it's useful, steps, assumptions, what was done, validation), kept **permanently — even if it fails**. That last part matters most: a documented dead end means you don't rediscover the same dead end six months later, and a documented success is a paper trail for why something works the way it does. Since writing one up costs almost nothing and pays off much later, capture the half-formed ones too, not just the ones you're already confident about.
