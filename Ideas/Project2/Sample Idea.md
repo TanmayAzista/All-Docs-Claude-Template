@@ -2,6 +2,7 @@
 type: idea
 status: proposed
 created: {{date}}
+updated: {{date}}
 tags: []
 ---
 

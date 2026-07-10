@@ -1,6 +1,15 @@
+---
+type: implementation-doc
+parent: Project2
+tags: [platform, implementation]
+created: {{date}}
+updated: {{date}}
+---
+
 # Project2 — Implementation Notes
 
-Related: [[Project2]], [[Project2 - Architecture Overview]]
+Related: [[Project2]]
+Sub-docs: [[Project2 - Architecture Overview]]
 
 ## Repo layout
 

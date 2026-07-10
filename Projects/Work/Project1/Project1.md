@@ -4,6 +4,7 @@ status: done
 area: Work
 parent:
 created: {{date}}
+updated: {{date}}
 tags: [tooling]
 ---
 
@@ -15,4 +16,4 @@ One or two lines describing what this project is and who it's for. This is an ex
 
 ## Status
 
-**Done / handed off.** Per [[Tracker/Quarterly/2026-Q1|2026-Q1]]: <summary of what shipped and the current handoff state>. No pending tasks remain — not tracked in `Tasks.md`.
+**Done / handed off.** Per [[2026-Q1]]: <summary of what shipped and the current handoff state>. No pending tasks remain — not tracked in `Tasks.md`.

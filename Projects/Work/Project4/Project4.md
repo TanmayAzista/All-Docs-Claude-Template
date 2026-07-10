@@ -4,6 +4,7 @@ status: active
 area: Work
 parent:
 created: {{date}}
+updated: {{date}}
 tags: [experiment]
 ---
 

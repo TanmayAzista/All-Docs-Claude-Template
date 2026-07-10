@@ -4,6 +4,7 @@ status: active
 area: 
 parent: 
 created: {{date}}
+updated: {{date}}
 tags: []
 ---
 

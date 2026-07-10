@@ -4,6 +4,7 @@ status: active
 area: Work
 parent:
 created: {{date}}
+updated: {{date}}
 tags: [platform]
 ---
 
@@ -15,7 +16,7 @@ One or two lines describing what this project is, who it's for, and its current 
 
 ## Status
 
-Active. Per [[Tracker/Quarterly/2026-Q1|2026-Q1]]: <summary of the latest quarter's progress>.
+Active. Per [[2026-Q1]]: <summary of the latest quarter's progress>.
 
 ## Documentation map
 

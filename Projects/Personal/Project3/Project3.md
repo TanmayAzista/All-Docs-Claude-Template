@@ -4,6 +4,7 @@ status: paused
 area: Personal
 parent:
 created: {{date}}
+updated: {{date}}
 tags: [learning]
 ---
 
